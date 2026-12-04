@@ -1,0 +1,29 @@
+MIT License
+
+Copyright (c) 2026 Chih-Kai Wang
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+Upstream Attribution:
+- Phase 1 baseline transduction components (`src/arc_v6_config.py`, `src/arc_loader.py`,
+  `src/arc_decoder.py`, `src/arc_solver.py`, `src/starter.py`, `src/assemble.py`) derive from
+  the open-source NVARC / Qwen3-4B SFT pipeline (`sorokin/qwen3_4b_grids15_sft139`,
+  `sorokin/pip-install-unsloth-flash-patch`) and open community wheelhouse releases.
+- Phase 2 program synthesis uses Qwen3.8-27B-FP8 served via vLLM 0.19.0.
